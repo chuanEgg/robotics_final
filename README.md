@@ -2,7 +2,7 @@
 
 Team 6 final project. A Techman TM5-900 arm draws with a chisel-tip marker. Starting from text or an image, the system plans both the strokes and the rotation of the nib along them. It also provides an ink preview, paper calibration, camera-based copying of drawings, and scoring of the finished result.
 
-**Demo video:** [YouTube](https://www.youtube.com/watch?v=-EGr_VCv8SA)
+**Demo video:** [YouTube](https://www.youtube.com/watch?v=v8xBsLqmaM0)
 
 <p align="center">
   <img src="robot_setup.png" width="320" alt="Hand-drawn concept art: a robot arm holding a marker, with a red arrow labelled DRAW pointing to a yellow scribble on a table">
