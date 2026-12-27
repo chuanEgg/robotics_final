@@ -1,0 +1,14 @@
+{
+ "note": "tilted pen lands (t + R(C) d) mm off in the base XY plane (C = TCP Euler C, deg); pose_at / build_fixed_nib_plan subtract it. Relative to the vertical pen. From the lean test (data/drawings/20261208_194656_leantest_leantest, photo 20261208_195206_photo_paper): the residual fit added to the previous correction (backup tilt_correction.json.before_lean). Valid for this grip of the pen.",
+ "tilt": 20.0,
+ "t_base": [
+  0.6891117482109129,
+  -3.104519096403302
+ ],
+ "d_base": [
+  1.6037739744076993,
+  -0.8614784614675308
+ ],
+ "fit_resid_mm": 0.66,
+ "time": "2026-12-08 19:56"
+}

@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "text": "robotics",
+   "font": "builtin",
+   "style": "centerline",
+   "size_mm": 24.0,
+   "u": 125.0,
+   "v": 178.0,
+   "rotate": 0.0
+  },
+  {
+   "text": "robotics",
+   "font": "UnifrakturMaguntia-Book.ttf",
+   "style": "faithful",
+   "size_mm": 24.0,
+   "u": 125.0,
+   "v": 139.0,
+   "rotate": 0.0
+  },
+  {
+   "text": "robotics",
+   "font": "/usr/share/fonts/opentype/urw-base35/Z003-MediumItalic.otf",
+   "style": "faithful",
+   "size_mm": 24.0,
+   "u": 125.0,
+   "v": 100.0,
+   "rotate": 0.0
+  },
+  {
+   "text": "robotics",
+   "font": "/usr/share/fonts/opentype/urw-base35/P052-Roman.otf",
+   "style": "faithful",
+   "size_mm": 24.0,
+   "u": 125.0,
+   "v": 61.0,
+   "rotate": 0.0
+  },
+  {
+   "text": "robotics",
+   "font": "/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf",
+   "style": "faithful",
+   "size_mm": 24.0,
+   "u": 125.0,
+   "v": 22.0,
+   "rotate": 0.0
+  }
+ ],
+ "pen": {
+  "mode": "nib",
+  "nib_deg": 130.0,
+  "analyzer": "nibfit",
+  "nibfit_angle_range": 45.0,
+  "nibfit_px_per_mm": 8.0,
+  "nibfit_turns": true,
+  "nibfit_fit_widths": true
+ },
+ "view_rot": 0,
+ "paper_when_made": {
+  "width": 289.2064287551672,
+  "height": 198.75362509765944,
+  "file_time": null
+ }
+}

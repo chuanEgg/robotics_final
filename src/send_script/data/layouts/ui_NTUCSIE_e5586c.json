@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "text": "",
+   "style": "faithful",
+   "rotate": 0.0,
+   "image": "ui_oe_NTUCSIE_0_285_555_898_0c8423.png",
+   "size_mm": 37.300000000000004,
+   "u": 137.55088495575222,
+   "v": 95.65
+  }
+ ],
+ "pen": {
+  "mode": "nib",
+  "nib_deg": 130.0,
+  "analyzer": "nibfit",
+  "nibfit_angle_range": 45.0,
+  "nibfit_px_per_mm": 8.0,
+  "nibfit_turns": true,
+  "nibfit_fit_widths": true
+ },
+ "view_rot": 0
+}

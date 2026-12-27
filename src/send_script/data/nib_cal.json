@@ -1,0 +1,64 @@
+{
+ "note": "dz = how much lower the nib bottom is than with the pen vertical (mm); draw with the model tip at PEN_SURFACE_Z + dz - press. Side-webcam nib-cal 2026-11-27, values checked by eye on overlays; 10deg +0 is the mean of two runs (0.81, 1.05); 30deg only +0 was measurable.",
+ "c_deg": 135.0,
+ "time": "2026-12-02 11:08:28",
+ "entries": [
+  {
+   "tilt": 10,
+   "dir_rel_nib": 0,
+   "dz": 0.65,
+   "dz_camera": 0.9,
+   "note": "lowered 0.25 after the 2026-11-27 ink test (+0/+180 lean towards/away from the side camera, end-on view)"
+  },
+  {
+   "tilt": 10,
+   "dir_rel_nib": 90,
+   "dz": -0.8
+  },
+  {
+   "tilt": 10,
+   "dir_rel_nib": 180,
+   "dz": -1.03,
+   "dz_camera": -0.78,
+   "note": "lowered 0.25 after the 2026-11-27 ink test (+0/+180 lean towards/away from the side camera, end-on view)"
+  },
+  {
+   "tilt": 10,
+   "dir_rel_nib": 270,
+   "dz": 0.72
+  },
+  {
+   "tilt": 20,
+   "dir_rel_nib": 0,
+   "dz": 0.79,
+   "dz_camera": 1.29,
+   "note": "lowered 0.35 after the 2026-11-27 ink test (+0/+180 lean towards/away from the side camera, end-on view); lowered 0.15 after the 20deg ink test"
+  },
+  {
+   "tilt": 20,
+   "dir_rel_nib": 90,
+   "dz": -1.27,
+   "dz_old_holder": -1.47,
+   "note": "2026-12-02 spring holder + new marker: tilted pen hovered ~2 mm, lowered 2.3; raised 0.5 (slightly too heavy); raised 2.0 mm 2026-12-08 from -3.27 (user: -3.27 pressed too much, +3.73 too high)"
+  },
+  {
+   "tilt": 20,
+   "dir_rel_nib": 180,
+   "dz": -1.88,
+   "dz_camera": -1.53,
+   "note": "lowered 0.35 after the 2026-11-27 ink test (+0/+180 lean towards/away from the side camera, end-on view)"
+  },
+  {
+   "tilt": 20,
+   "dir_rel_nib": 270,
+   "dz": 0.97,
+   "dz_camera": 1.37,
+   "note": "lowered 0.40 after the 20deg ink test"
+  },
+  {
+   "tilt": 30,
+   "dir_rel_nib": 0,
+   "dz": 1.73
+  }
+ ]
+}

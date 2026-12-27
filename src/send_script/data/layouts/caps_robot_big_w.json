@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "image": "old_english_caps_ROBOT.png",
+   "text": "",
+   "style": "faithful",
+   "size_mm": 45.0,
+   "u": 130.0,
+   "v": 95.0,
+   "rotate": 0.0
+  }
+ ],
+ "pen": {
+  "mode": "nib",
+  "nib_deg": 130.0,
+  "analyzer": "nibfit",
+  "nibfit_angle_range": 45.0,
+  "nibfit_px_per_mm": 8.0,
+  "nibfit_turns": true,
+  "nibfit_fit_widths": true
+ },
+ "view_rot": 0,
+ "paper_when_made": {
+  "width": 287.9593930049793,
+  "height": 196.23199651414598,
+  "file_time": null
+ }
+}

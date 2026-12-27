@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ROS 2 / colcon build output
+build/
+install/
+log/
+
+# Written by the app at runtime
+src/send_script/data/drawings/
+src/send_script/data/measurements/
+src/send_script/data/cache/
+src/send_script/data/images/ui_*.png
+src/send_script/data/layouts/ui_*.json
+*.bak
+*.tmp
+
+# Optional PenGPT environment and weights
+.pengpt/
+src/send_script/data/pengpt/
+
+# Archives, editors, OS
+*.zip
+*.swp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

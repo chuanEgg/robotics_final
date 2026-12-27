@@ -1,0 +1,378 @@
+{
+"/mnt/c/Users/User/Downloads/team6_robotic_drawing/src/send_script/data/fonts/UnifrakturMaguntia-Book.ttf": {
+"mtime": 1798359988.0,
+"label": "UnifrakturMaguntia"
+},
+"/usr/share/fonts/opentype/font-awesome/FontAwesome.otf": {
+"mtime": 1477324374.0,
+"label": null
+},
+"/usr/share/fonts/opentype/porson/GFSPorson.otf": {
+"mtime": 1157721068.0,
+"label": null
+},
+"/usr/share/fonts/opentype/urw-base35/C059-BdIta.otf": {
+"mtime": 1592310105.0,
+"label": "C059 Bold Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/C059-Bold.otf": {
+"mtime": 1592310105.0,
+"label": "C059 Bold"
+},
+"/usr/share/fonts/opentype/urw-base35/C059-Italic.otf": {
+"mtime": 1592310105.0,
+"label": "C059 Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/C059-Roman.otf": {
+"mtime": 1592310105.0,
+"label": "C059"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Bold.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Mono PS Bold"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-BoldItalic.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Mono PS Bold Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Italic.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Mono PS Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Regular.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Mono PS"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusRoman-Bold.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Roman Bold"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusRoman-BoldItalic.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Roman Bold Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusRoman-Italic.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Roman Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusRoman-Regular.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Roman"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSans-Bold.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans Bold"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSans-BoldItalic.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans Bold Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSans-Italic.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSans-Regular.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Bold.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans Narrow Bold"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-BoldOblique.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans Narrow Bold Oblique"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Oblique.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans Narrow Oblique"
+},
+"/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Regular.otf": {
+"mtime": 1592310105.0,
+"label": "Nimbus Sans Narrow"
+},
+"/usr/share/fonts/opentype/urw-base35/P052-Bold.otf": {
+"mtime": 1592310105.0,
+"label": "P052 Bold"
+},
+"/usr/share/fonts/opentype/urw-base35/P052-BoldItalic.otf": {
+"mtime": 1592310105.0,
+"label": "P052 Bold Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/P052-Italic.otf": {
+"mtime": 1592310105.0,
+"label": "P052 Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/P052-Roman.otf": {
+"mtime": 1592310105.0,
+"label": "P052"
+},
+"/usr/share/fonts/opentype/urw-base35/URWBookman-Demi.otf": {
+"mtime": 1592310105.0,
+"label": "URW Bookman Demi"
+},
+"/usr/share/fonts/opentype/urw-base35/URWBookman-DemiItalic.otf": {
+"mtime": 1592310105.0,
+"label": "URW Bookman Demi Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/URWBookman-Light.otf": {
+"mtime": 1592310105.0,
+"label": "URW Bookman Light"
+},
+"/usr/share/fonts/opentype/urw-base35/URWBookman-LightItalic.otf": {
+"mtime": 1592310105.0,
+"label": "URW Bookman Light Italic"
+},
+"/usr/share/fonts/opentype/urw-base35/URWGothic-Book.otf": {
+"mtime": 1592310105.0,
+"label": "URW Gothic"
+},
+"/usr/share/fonts/opentype/urw-base35/URWGothic-BookOblique.otf": {
+"mtime": 1592310105.0,
+"label": "URW Gothic Book Oblique"
+},
+"/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf": {
+"mtime": 1592310105.0,
+"label": "URW Gothic Demi"
+},
+"/usr/share/fonts/opentype/urw-base35/URWGothic-DemiOblique.otf": {
+"mtime": 1592310105.0,
+"label": "URW Gothic Demi Oblique"
+},
+"/usr/share/fonts/opentype/urw-base35/Z003-MediumItalic.otf": {
+"mtime": 1592310105.0,
+"label": "Z003 Medium Italic"
+},
+"/usr/share/fonts/truetype/arphic-bkai00mp/bkai00mp.ttf": {
+"mtime": 1764173634.0,
+"label": "AR PL KaitiM Big5"
+},
+"/usr/share/fonts/truetype/arphic-bsmi00lp/bsmi00lp.ttf": {
+"mtime": 1763931248.0,
+"label": "AR PL Mingti2L Big5"
+},
+"/usr/share/fonts/truetype/arphic-gbsn00lp/gbsn00lp.ttf": {
+"mtime": 947083882.0,
+"label": "AR PL SungtiL GB"
+},
+"/usr/share/fonts/truetype/arphic-gkai00mp/gkai00mp.ttf": {
+"mtime": 947083946.0,
+"label": "AR PL KaitiM GB"
+},
+"/usr/share/fonts/truetype/baskerville/GFSBaskerville.otf": {
+"mtime": 1174976300.0,
+"label": null
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Sans Bold"
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Sans"
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Sans Mono Bold"
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSansMono-BoldOblique.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Sans Mono Bold Oblique"
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Oblique.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Sans Mono Oblique"
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Sans Mono"
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Serif Bold"
+},
+"/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf": {
+"mtime": 1764584760.0,
+"label": "DejaVu Serif"
+},
+"/usr/share/fonts/truetype/font-awesome/fontawesome-webfont.ttf": {
+"mtime": 1477324374.0,
+"label": null
+},
+"/usr/share/fonts/truetype/lato/Lato-Black.ttf": {
+"mtime": 1438879318.0,
+"label": "Lato Black"
+},
+"/usr/share/fonts/truetype/lato/Lato-BlackItalic.ttf": {
+"mtime": 1438879318.0,
+"label": "Lato Black Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Bold.ttf": {
+"mtime": 1438879318.0,
+"label": "Lato Bold"
+},
+"/usr/share/fonts/truetype/lato/Lato-BoldItalic.ttf": {
+"mtime": 1438879318.0,
+"label": "Lato Bold Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Hairline.ttf": {
+"mtime": 1438879318.0,
+"label": "Lato Hairline"
+},
+"/usr/share/fonts/truetype/lato/Lato-HairlineItalic.ttf": {
+"mtime": 1438879318.0,
+"label": "Lato Hairline Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Heavy.ttf": {
+"mtime": 1438879318.0,
+"label": "Lato Heavy"
+},
+"/usr/share/fonts/truetype/lato/Lato-HeavyItalic.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Heavy Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Italic.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Light.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Light"
+},
+"/usr/share/fonts/truetype/lato/Lato-LightItalic.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Light Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Medium.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Medium"
+},
+"/usr/share/fonts/truetype/lato/Lato-MediumItalic.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Medium Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Regular.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato"
+},
+"/usr/share/fonts/truetype/lato/Lato-Semibold.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Semibold"
+},
+"/usr/share/fonts/truetype/lato/Lato-SemiboldItalic.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Semibold Italic"
+},
+"/usr/share/fonts/truetype/lato/Lato-Thin.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Thin"
+},
+"/usr/share/fonts/truetype/lato/Lato-ThinItalic.ttf": {
+"mtime": 1438879319.0,
+"label": "Lato Thin Italic"
+},
+"/usr/share/fonts/truetype/lyx/cmr10.ttf": {
+"mtime": 1771068816.0,
+"label": "cmr10 LyX"
+},
+"/usr/share/fonts/truetype/lyx/dsrom10.ttf": {
+"mtime": 1771068816.0,
+"label": "dsrom10 LyX"
+},
+"/usr/share/fonts/truetype/lyx/eufm10.ttf": {
+"mtime": 1771068816.0,
+"label": "eufm10 LyX"
+},
+"/usr/share/fonts/truetype/lyx/stmary10.ttf": {
+"mtime": 1771068816.0,
+"label": "stmary10 LyX"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-B.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-BI.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-C.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-Italic[wdth,wght].ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-L.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-LI.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-M.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-MI.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-R.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-RI.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu-Th.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuMono-B.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Mono"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuMono-BI.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Mono Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuMono-Italic[wght].ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Mono Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuMono-R.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Mono"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuMono-RI.ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Mono Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuMono[wght].ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu Mono"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuSans-Italic[wdth,wght].ttf": {
+"mtime": 1711050990.0,
+"label": "Ubuntu Sans Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuSansMono-Italic[wght].ttf": {
+"mtime": 1711050972.0,
+"label": "Ubuntu Sans Mono Italic"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuSansMono[wght].ttf": {
+"mtime": 1711050972.0,
+"label": "Ubuntu Sans Mono"
+},
+"/usr/share/fonts/truetype/ubuntu/UbuntuSans[wdth,wght].ttf": {
+"mtime": 1711050990.0,
+"label": "Ubuntu Sans"
+},
+"/usr/share/fonts/truetype/ubuntu/Ubuntu[wdth,wght].ttf": {
+"mtime": 1711051855.0,
+"label": "Ubuntu"
+}
+}

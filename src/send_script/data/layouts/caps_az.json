@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "image": "old_english_caps_az_row1.png",
+   "text": "",
+   "style": "faithful",
+   "size_mm": 42.96,
+   "u": 145.0,
+   "v": 183.5,
+   "rotate": 0.0
+  },
+  {
+   "image": "old_english_caps_az_row2.png",
+   "text": "",
+   "style": "faithful",
+   "size_mm": 38.28,
+   "u": 145.0,
+   "v": 133.0,
+   "rotate": 0.0
+  },
+  {
+   "image": "old_english_caps_az_row3.png",
+   "text": "",
+   "style": "faithful",
+   "size_mm": 44.76,
+   "u": 145.0,
+   "v": 81.5,
+   "rotate": 0.0
+  },
+  {
+   "image": "old_english_caps_az_row4.png",
+   "text": "",
+   "style": "faithful",
+   "size_mm": 47.64,
+   "u": 145.0,
+   "v": 25.0,
+   "rotate": 0.0
+  }
+ ],
+ "pen": {
+  "mode": "nib",
+  "nib_deg": 130.0,
+  "analyzer": "nibfit",
+  "nibfit_angle_range": 45.0,
+  "nibfit_px_per_mm": 8.0,
+  "nibfit_turns": true,
+  "nibfit_fit_widths": true
+ },
+ "view_rot": 0,
+ "paper_when_made": {
+  "width": 287.9593930049793,
+  "height": 196.23199651414598,
+  "file_time": null
+ }
+}

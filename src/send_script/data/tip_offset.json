@@ -1,0 +1,10 @@
+{
+ "offset_xy": [
+  -2.515713240468499,
+  16.80120282780671
+ ],
+ "ladders": 9,
+ "c_deg": 135.0,
+ "note": "pen tip position minus camera-mapped TCP position (base mm), pen vertical",
+ "time": "2026-12-04 14:14:03"
+}
