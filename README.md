@@ -4,6 +4,12 @@ Team 6 final project. A Techman TM5-900 arm draws with a chisel-tip marker. Star
 
 **Demo video:** [YouTube](https://www.youtube.com/watch?v=-EGr_VCv8SA)
 
+<p align="center">
+  <img src="robot_setup.png" width="320" alt="Hand-drawn concept art: a robot arm holding a marker, with a red arrow labelled DRAW pointing to a yellow scribble on a table">
+  <br>
+  <em>Original concept art. Actual robot may draw better than this.</em>
+</p>
+
 ## Authors
 
 | Name | Affiliation |
